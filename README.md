@@ -52,8 +52,8 @@ The donut on the right is plain ASCII, rendered frame by frame.
 ### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,threejs,java,py&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,threejs,java,py&theme=light" alt="TypeScript, JavaScript, React, Next.js, Three.js, Java, Python" height="40"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cthreejs%2Cjava%2Cpy&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cthreejs%2Cjava%2Cpy&theme=light" alt="TypeScript, JavaScript, React, Next.js, Three.js, Java, Python" height="40"/>
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/glsl-dark.svg"/>
