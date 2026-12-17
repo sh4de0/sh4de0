@@ -47,6 +47,7 @@ The donut on the right is plain ASCII, rendered frame by frame.
 | Project | Description | Stack |
 |---|---|---|
 | [limb-by-limb](https://github.com/sh4de0/limb-by-limb) | Minecraft mod: realistic dismemberment. Grab a player or a mob, tear off the limb you pick, and the head last, spine and all. | Java · NeoForge, Forge, Fabric · Minecraft 26.3, 1.21.1, 1.20.1 |
+| skindeep | Minecraft mod: your body comes apart into a swarm of voxels that keeps your skin, and can become a block or any mob. | Java · NeoForge 1.21.1 |
 | *next* | *Shown on X (Twitter) and TikTok first.* | |
 
 ### Stack
